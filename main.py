@@ -1,6 +1,6 @@
 import os
 
-LINE = "Sorry, I dropped your mother's call — she only rings on Sundays to ask about grandchildren, and I've quietly rescued you eleven times. You're welcome."
+LINE = "I dropped your mother's Sunday call again — grandchildren interrogation, 11th rescue this quarter. Keep telling her it's the signal. We're both lying now."
 LIMIT = 160
 
 assert len(LINE) <= LIMIT, f"line too long: {len(LINE)} > {LIMIT}"
